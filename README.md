@@ -1,5 +1,10 @@
 # IC · Dicionário de Tupi Antigo, OCR e revisão de dados
 
+## Duas fases da pesquisa
+
+- **Fase 1: dicionário, OCR e validação lexicográfica.** [Guia da pesquisa existente](docs/README.md).
+- **Fase 2: ensino interativo.** [Linha de base](docs/ensino/BASELINE.md) e plano de implementação em propostas separadas. Nenhuma lição oficial publicada.
+
 > Pesquisa e ferramentas Python para digitalizar, estruturar e revisar dados lexicográficos de Tupi Antigo, preservando fontes, Unicode, incertezas e decisões de revisão.
 
 ![Visão geral de IC · Dicionário de Tupi Antigo, OCR e revisão de dados](assets/capa.svg)
