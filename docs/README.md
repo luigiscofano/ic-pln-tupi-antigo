@@ -1,16 +1,12 @@
 # Documentação
 
-## Ensino interativo · Fase 2
+[Início](../README.md) · [Fase 1: execução](../README.md#como-executar) · [Fase 2: execução](ensino/README.md#executar-o-piloto)
 
-O novo trabalho começa pelo [registro da linha de base](ensino/BASELINE.md). Os documentos abaixo continuam descrevendo a Fase 1.
+## Fase 2 · Ensino interativo
 
-[Início](../README.md) · [Como executar](../README.md#como-executar) · [Aprendizagem](../README.md#o-que-desenvolvi-e-aprendi) · [Estado atual](../README.md#estado-atual)
+[Guia da fase](ensino/README.md) · [Arquitetura](ensino/arquitetura.md) · [Produto e pedagogia](ensino/produto-e-pedagogia.md) · [Design e acessibilidade](ensino/design-e-acessibilidade.md) · [Dados e proveniência](ensino/dados-e-proveniencia.md) · [Protocolo de revisão](ensino/protocolo-de-revisao.md) · [Avaliação](ensino/analise-e-avaliacao.md) · [Testes e publicação](ensino/testes-e-publicacao.md) · [SIICUSP](ensino/roteiro-siicusp.md)
 
-> **Nesta área:** guias de arquitetura, reprodução, decisões e evidências; os exemplos executáveis e o estado consolidado estão na raiz.
-
-[Início](../README.md) · [Como executar](../README.md#como-executar) · [Aprendizagem](../README.md#o-que-desenvolvi-e-aprendi) · [Estado atual](../README.md#estado-atual)
-
-> **Nesta área:** guias de arquitetura, reprodução, decisões e evidências; os exemplos executáveis e o estado consolidado estão na raiz.
+## Fase 1 · Dicionário, OCR e validação lexicográfica
 
 | Documento | Pergunta |
 | --- | --- |
@@ -27,11 +23,3 @@ O novo trabalho começa pelo [registro da linha de base](ensino/BASELINE.md). Os
 | [Publicação](PUBLICACAO.md) | Quais PRs compõem a edição? |
 
 [Inventário da recuperação](INVENTARIO.md) · [Experimentos](EXPERIMENTOS.md) · [Decisões](DECISOES.md)
-
----
-
-**Projeto:** [IC · Dicionário de Tupi Antigo, OCR e revisão de dados](../README.md). Consulte a raiz para os requisitos e o primeiro comando; este guia aprofunda a área `docs/`.
-
----
-
-**Projeto:** [IC · Dicionário de Tupi Antigo, OCR e revisão de dados](../README.md). Consulte a raiz para os requisitos e o primeiro comando; este guia aprofunda a área `docs/`.

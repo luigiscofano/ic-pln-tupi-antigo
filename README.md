@@ -1,23 +1,61 @@
-# IC · Dicionário de Tupi Antigo, OCR e revisão de dados
+# IC · Tupi Antigo: do dicionário ao ensino interativo
 
-## Duas fases da pesquisa
+> Iniciação científica de **Luigi Scofano de Araujo**, sob orientação do **Prof. Dr. Marcelo Finger (IME-USP)**. Da digitalização e revisão de fontes históricas a uma experiência de aprendizagem com exemplos rastreáveis.
 
-- **Fase 1: dicionário, OCR e validação lexicográfica.** [Guia da pesquisa existente](docs/README.md).
-- **Fase 2: ensino interativo.** [Linha de base](docs/ensino/BASELINE.md) e plano de implementação em propostas separadas. Nenhuma lição oficial publicada. [Dados e curadoria](conteudo/ensino/README.md) · [Rodar o piloto](apps/ensino-web/README.md).
-
-> Pesquisa e ferramentas Python para digitalizar, estruturar e revisar dados lexicográficos de Tupi Antigo, preservando fontes, Unicode, incertezas e decisões de revisão.
+| Fase | O que você encontra | Por onde começar |
+| --- | --- | --- |
+| **Fase 1 · Dicionário, OCR e validação lexicográfica** | Pipeline Python, dados fictícios, notebook e acervo de pesquisa | [Executar a Fase 1](#como-executar) · [Metodologia](docs/METODOLOGIA.md) |
+| **Fase 2 · Ensino interativo de Tupi Antigo** | Piloto técnico de lições curtas, fluxo de revisão e pacote didático reproduzível | [Executar a Fase 2](docs/ensino/README.md#executar-o-piloto) · [Estado e limites](#fase-2-ensino-interativo) |
 
 ![Visão geral de IC · Dicionário de Tupi Antigo, OCR e revisão de dados](assets/capa.svg)
 
 [![Verificação](https://github.com/luigiscofano/ic-pln-tupi-antigo/actions/workflows/verificacao.yml/badge.svg?branch=main)](https://github.com/luigiscofano/ic-pln-tupi-antigo/actions/workflows/verificacao.yml)
 
-[O que faz](#o-que-este-projeto-faz) · [Módulos](#funcionalidades-e-módulos) · [Executar](#como-executar) · [Aprendizagem](#o-que-desenvolvi-e-aprendi) · [Estado atual](#estado-atual) · [Documentação](#documentação-e-navegação)
+[Fase 2](#fase-2-ensino-interativo) · [Fase 1](#o-que-este-projeto-faz) · [Módulos](#funcionalidades-e-módulos) · [Executar](#como-executar) · [Aprendizagem](#o-que-desenvolvi-e-aprendi) · [Estado atual](#estado-atual) · [Documentação](#documentação-e-navegação)
+
+## Fase 2: ensino interativo
+
+**Prévia técnica, não um curso publicado.** O piloto demonstra escolha, ordenação, consulta à fonte, feedback e retomada local. A demonstração usa uma lição e seis exercícios sintéticos em português, sem conteúdo histórico aprovado. Candidatos históricos só entram no pacote oficial depois de revisão linguística e conferência dos direitos. Atualizar o código ou aprovar os testes não substitui nenhuma dessas etapas.
+
+**Fluxo:** fonte autorizada → importação conservadora → auditoria → revisão humana → pacote didático → app web. O app não consulta o Drive, não requer conta e não envia respostas.
+
+<details>
+<summary>Ver as capturas reais do piloto</summary>
+
+![Tela de exercício da demonstração no computador](docs/ensino/imagens/licao-desktop.png)
+
+[Ver a mesma experiência no celular](docs/ensino/imagens/licao-celular.png) · [Como executar a prévia](docs/ensino/README.md#executar-o-piloto)
+
+</details>
+
+<details>
+<summary>Arquitetura, produto e design</summary>
+
+[Arquitetura e integração](docs/ensino/arquitetura.md) · [Escopo e pedagogia](docs/ensino/produto-e-pedagogia.md) · [Design e acessibilidade](docs/ensino/design-e-acessibilidade.md) · [Aplicação web](apps/ensino-web/README.md)
+
+</details>
+
+<details>
+<summary>Fontes, dados, validações e resultados</summary>
+
+[Conteúdo e comandos de curadoria](conteudo/ensino/README.md) · [Dados e proveniência](docs/ensino/dados-e-proveniencia.md) · [Protocolo de revisão](docs/ensino/protocolo-de-revisao.md) · [Auditoria e avaliação](docs/ensino/analise-e-avaliacao.md) · [Testes e publicação](docs/ensino/testes-e-publicacao.md)
+
+</details>
+
+<details>
+<summary>Roteiro de trabalho, contribuição e SIICUSP</summary>
+
+[Guia da nova fase](docs/ensino/README.md) · [Decisões técnicas](docs/ensino/decisoes/0001-piloto-estatico.md) · [Roteiro de três minutos para o SIICUSP](docs/ensino/roteiro-siicusp.md) · [Como contribuir](CONTRIBUTING.md) · [Direitos e créditos](DIREITOS_E_CREDITOS.md)
+
+</details>
 
 ## O que este projeto faz
 
+### Fase 1: dicionário, OCR e validação lexicográfica
+
 Documenta a iniciação científica de **Luigi Scofano de Araujo**, orientada pelo **Prof. Dr. Marcelo Finger, do IME-USP**, e reúne ferramentas para organizar dados de um dicionário de Tupi Antigo. A pesquisa trata da passagem de fontes lexicográficas para registros estruturados, preservando formas originais, grafias, traduções, localização e pendências de revisão.
 
-O repositório contém um pipeline executável de auditoria, métricas, um notebook de demonstração, um Colab recuperado e documentação de metodologia. A demonstração usa três registros fictícios. Ele **não distribui um corpus integral validado nem oferece um tradutor automático de frases**.
+Nesta primeira fase, o repositório contém um pipeline executável de auditoria, métricas, um notebook de demonstração, um Colab recuperado e documentação de metodologia. A demonstração usa três registros fictícios. Ele **não distribui um corpus integral validado nem oferece um tradutor automático de frases**.
 
 ## Qual problema resolve
 
@@ -207,7 +245,7 @@ A orientação desta IC é de **Marcelo Finger**. A parceria acadêmica com **Ca
 <details>
 <summary>Expandir autoria, referências e licença</summary>
 
-**Luigi Scofano de Araujo · Engenharia de Computação, Poli-USP · USP 13680334.** Fontes recuperados, componentes de terceiros e trabalhos em grupo mantêm os créditos indicados nos arquivos e na documentação.
+**Luigi Scofano de Araujo · Engenharia de Computação, Poli-USP · USP 13680334.** Fontes recuperadas, componentes de terceiros e trabalhos em grupo mantêm os créditos indicados nos arquivos e na documentação.
 
 [Direitos e créditos](DIREITOS_E_CREDITOS.md) · [Procedência](docs/PROCEDENCIA.md) · [Como contribuir](CONTRIBUTING.md) · [Mudanças](CHANGELOG.md)
 

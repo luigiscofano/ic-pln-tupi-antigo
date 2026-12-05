@@ -2,7 +2,7 @@
 
 Aplicação piloto da **Fase 2** da IC. O pacote distribuído nesta prévia contém uma lição de seis exercícios sintéticos em português. Ele testa a interface e a trilha de fontes, sem apresentar esses exercícios como conteúdo histórico ou aula oficial de tupi antigo.
 
-[Visão geral da Fase 2](../../docs/ensino/BASELINE.md) · [Preparação do conteúdo](../../conteudo/ensino/README.md) · [Pesquisa original](../../README.md)
+[Visão geral da Fase 2](../../docs/ensino/README.md) · [Preparação do conteúdo](../../conteudo/ensino/README.md) · [Pesquisa original](../../README.md)
 
 ## Rodar a prévia
 

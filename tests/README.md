@@ -1,5 +1,8 @@
 # Testes e critérios de aprovação
 
+> **Fase 2:** os [testes do piloto](../docs/ensino/testes-e-publicacao.md) cobrem contrato e dados, motor web e navegação, sem tomar a demo antiga como corpus validado.
+
+
 [Início](../README.md) · [Como executar](../README.md#como-executar) · [Aprendizagem](../README.md#o-que-desenvolvi-e-aprendi) · [Estado atual](../README.md#estado-atual)
 
 > **Nesta área:** testes e seus critérios de aprovação; um resultado deve ser interpretado dentro da cobertura documentada.

@@ -1,6 +1,6 @@
 # Design e acessibilidade · Fase 2
 
-[Linhas da pesquisa](BASELINE.md) · [Executar o piloto](../../apps/ensino-web/README.md)
+[Guia da fase](README.md) · [Teste de interface](testes-e-publicacao.md)
 
 A direção visual é uma **identidade editorial marcada pelo til**, com azul-tinta, coral, superfície clara e tipografia em destaque. O símbolo é abstrato, não um grafismo tradicional. Cabeçalho, rodapé e ritmo de leitura persistem ao navegar. A tela inicial prioriza o início da lição, e a tela de exercício prioriza enunciado, resposta e feedback. Não copie mascotes, marcas ou grafismos de terceiros nem atribua formas abstratas a povos indígenas. Em material cultural específico, registre autoria, contexto e autorização apropriada.
 
