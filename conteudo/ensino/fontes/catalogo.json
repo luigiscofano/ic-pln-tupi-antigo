@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "tudet",
+      "title": "Universal Dependencies — Tupinambá–TuDeT",
+      "url": "https://universaldependencies.org/treebanks/tpn_tudet/index.html",
+      "repository": "https://github.com/UniversalDependencies/UD_Tupinamba-TuDeT",
+      "path": "tpn_tudet-ud-test.conllu",
+      "pin": "a2a743c31dde84ad2fbb89935335fe3855d51017",
+      "gitBlobSha1": "00e2e1b589d4371f64666d8b0c5018032a02b513",
+      "consultedAt": "2026-12-04",
+      "licenseReported": "CC BY-SA 4.0",
+      "distributionDecision": "pendente para o material didático e para materiais subjacentes ou separados"
+    },
+    {
+      "id": "anchieta-1595",
+      "title": "Arte de grammatica da lingoa mais usada na costa do Brasil",
+      "creator": "José de Anchieta",
+      "edition": "Coimbra: Antonio de Mariz, 1595",
+      "url": "https://digital.bbm.usp.br/handle/bbm/4674",
+      "consultedAt": "2026-12-04",
+      "distributionDecision": "pendente; nenhuma imagem da edição digital foi copiada"
+    },
+    {
+      "id": "carvalho-navarro",
+      "title": "Tabela de trabalho Carvalho–Navarro",
+      "edition": "XLSX de cinco colunas, modificado em 17/03/2026",
+      "distributionDecision": "restrito; requer decisão específica antes de distribuir texto ou imagens",
+      "columnMap": "carvalho-navarro-mapa.json"
+    },
+    {
+      "id": "bilingo",
+      "title": "Bilingo — portal de referência",
+      "url": "https://gpadpoll.github.io/bilingo-portal/",
+      "paper": "https://aclanthology.org/2024.propor-2.5/",
+      "distributionDecision": "referência de produto e método; não é fonte didática para este curso"
+    }
+  ]
+}

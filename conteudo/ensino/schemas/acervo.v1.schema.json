@@ -1,0 +1,604 @@
+{
+  "$defs": {
+    "example": {
+      "additionalProperties": false,
+      "properties": {
+        "externalId": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "language": {
+          "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$",
+          "type": "string"
+        },
+        "locator": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "raw": {
+          "type": "string"
+        },
+        "reviewedTranslation": {
+          "type": "string"
+        },
+        "sourceId": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "sourceTranslation": {
+          "type": "string"
+        },
+        "teaching": {
+          "type": "string"
+        },
+        "url": {
+          "pattern": "^https://.+",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "sourceId",
+        "externalId",
+        "language",
+        "raw"
+      ],
+      "type": "object"
+    },
+    "exercise": {
+      "additionalProperties": false,
+      "properties": {
+        "answer": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "exampleIds": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+            "type": "string"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "feedback": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "intent": {
+          "enum": [
+            "recognition",
+            "ordering",
+            "interpretation"
+          ]
+        },
+        "items": {
+          "items": {
+            "$ref": "#/$defs/item"
+          },
+          "minItems": 2,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "prompt": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "senseIds": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+            "type": "string"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "sourceIds": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "stimulus": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "type": {
+          "enum": [
+            "choice",
+            "order"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "type",
+        "intent",
+        "prompt",
+        "items",
+        "answer",
+        "feedback",
+        "sourceIds",
+        "senseIds",
+        "exampleIds"
+      ],
+      "type": "object"
+    },
+    "item": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "text": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "text"
+      ],
+      "type": "object"
+    },
+    "lemma": {
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "language": {
+          "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$",
+          "type": "string"
+        },
+        "locator": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "nfc": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "raw": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "sourceId": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "spelling": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "language",
+        "sourceId",
+        "locator",
+        "raw",
+        "nfc",
+        "spelling"
+      ],
+      "type": "object"
+    },
+    "lesson": {
+      "additionalProperties": false,
+      "properties": {
+        "exerciseIds": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+            "type": "string"
+          },
+          "minItems": 1,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "intro": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "minutes": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "objective": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "prerequisiteIds": {
+          "items": {
+            "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+            "type": "string"
+          },
+          "minItems": 0,
+          "type": "array",
+          "uniqueItems": true
+        },
+        "title": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "objective",
+        "minutes",
+        "exerciseIds",
+        "prerequisiteIds"
+      ],
+      "type": "object"
+    },
+    "occurrence": {
+      "additionalProperties": false,
+      "properties": {
+        "annotation": {
+          "type": "string"
+        },
+        "annotationLemma": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "certainty": {
+          "enum": [
+            "alta",
+            "media",
+            "baixa",
+            "nao_avaliada"
+          ]
+        },
+        "exampleId": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "lemmaId": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "position": {
+          "minimum": 1,
+          "type": "integer"
+        },
+        "senseId": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "surface": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "exampleId",
+        "position",
+        "surface",
+        "annotationLemma",
+        "certainty"
+      ],
+      "type": "object"
+    },
+    "review": {
+      "additionalProperties": false,
+      "properties": {
+        "contentDigest": {
+          "pattern": "^[a-f0-9]{64}$",
+          "type": "string"
+        },
+        "date": {
+          "format": "date",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "itemId": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "justification": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "reference": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "role": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "candidato",
+            "em_revisao",
+            "aprovado",
+            "rejeitado"
+          ]
+        },
+        "table": {
+          "enum": [
+            "lemmas",
+            "senses",
+            "examples",
+            "occurrences",
+            "exercises",
+            "lessons"
+          ]
+        },
+        "version": {
+          "minimum": 1,
+          "type": "integer"
+        }
+      },
+      "required": [
+        "id",
+        "table",
+        "itemId",
+        "version",
+        "status",
+        "contentDigest",
+        "date",
+        "role",
+        "justification",
+        "reference"
+      ],
+      "type": "object"
+    },
+    "sense": {
+      "additionalProperties": false,
+      "properties": {
+        "gloss": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "language": {
+          "pattern": "^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$",
+          "type": "string"
+        },
+        "lemmaId": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "partOfSpeech": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "sourceId": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "lemmaId",
+        "sourceId",
+        "language",
+        "gloss"
+      ],
+      "type": "object"
+    },
+    "source": {
+      "additionalProperties": false,
+      "properties": {
+        "attribution": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "consultedAt": {
+          "format": "date",
+          "type": "string"
+        },
+        "creator": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "edition": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "id": {
+          "pattern": "^[a-z0-9][a-z0-9._-]{0,100}$",
+          "type": "string"
+        },
+        "license": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "note": {
+          "type": "string"
+        },
+        "pin": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "rights": {
+          "enum": [
+            "demonstracao",
+            "pendente",
+            "distribuivel",
+            "restrito"
+          ]
+        },
+        "title": {
+          "minLength": 1,
+          "pattern": "\\S",
+          "type": "string"
+        },
+        "url": {
+          "pattern": "^https://.+",
+          "type": "string"
+        }
+      },
+      "required": [
+        "id",
+        "title",
+        "creator",
+        "rights"
+      ],
+      "type": "object"
+    }
+  },
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "additionalProperties": false,
+  "properties": {
+    "examples": {
+      "items": {
+        "$ref": "#/$defs/example"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "exercises": {
+      "items": {
+        "$ref": "#/$defs/exercise"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "lemmas": {
+      "items": {
+        "$ref": "#/$defs/lemma"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "lessons": {
+      "items": {
+        "$ref": "#/$defs/lesson"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "occurrences": {
+      "items": {
+        "$ref": "#/$defs/occurrence"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "purpose": {
+      "enum": [
+        "demo",
+        "official"
+      ]
+    },
+    "reviews": {
+      "items": {
+        "$ref": "#/$defs/review"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "schemaVersion": {
+      "const": 1
+    },
+    "senses": {
+      "items": {
+        "$ref": "#/$defs/sense"
+      },
+      "minItems": 0,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "sources": {
+      "items": {
+        "$ref": "#/$defs/source"
+      },
+      "minItems": 1,
+      "type": "array",
+      "uniqueItems": false
+    },
+    "version": {
+      "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]{0,49}$",
+      "type": "string"
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "purpose",
+    "version",
+    "sources",
+    "lemmas",
+    "senses",
+    "examples",
+    "occurrences",
+    "reviews",
+    "exercises",
+    "lessons"
+  ],
+  "type": "object"
+}

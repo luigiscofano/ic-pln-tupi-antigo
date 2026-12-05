@@ -1,5 +1,8 @@
 # Scripts de reprodução
 
+> **Fase 2:** a preparação do piloto web é feita em `scripts/ensino/`. Veja [os comandos de importação, auditoria e exportação](../conteudo/ensino/README.md). Os scripts de demonstração da Fase 1 permanecem independentes.
+
+
 [Início](../README.md) · [Como executar](../README.md#como-executar) · [Aprendizagem](../README.md#o-que-desenvolvi-e-aprendi) · [Estado atual](../README.md#estado-atual)
 
 > **Nesta área:** ferramentas de reprodução e verificação, executadas a partir da raiz conforme as dependências do projeto.

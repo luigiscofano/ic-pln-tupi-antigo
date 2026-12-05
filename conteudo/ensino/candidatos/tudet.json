@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "sourceId": "tudet",
+  "pin": "a2a743c31dde84ad2fbb89935335fe3855d51017",
+  "note": "Esta lista guarda referências, não reproduções. Folhas informadas pelo corpus, ainda sem cotejo com o fac-símile. Nenhum candidato entra no pacote de demonstração ou oficial.",
+  "candidates": [
+    {"id": "tudet-0033.21", "externalId": "0033.21", "locator": "21v", "status": "candidato", "firstLine": 7330, "lastLine": 7335, "note": "Cotejar leitura, glosa e forma de exibição antes de escrever o primeiro exercício."},
+    {"id": "tudet-00.3325", "externalId": "00.3325", "locator": "25", "status": "candidato", "firstLine": 7353, "lastLine": 7359, "note": "Contraste opcional de forma anotada com o mesmo lema; confirmar modalidade."},
+    {"id": "tudet-0033.441", "externalId": "0033.441", "locator": "44v", "status": "candidato", "firstLine": 7422, "lastLine": 7427, "note": "Extensão possível após revisão; não introduzir várias construções logo no início."},
+    {"id": "tudet-0033.442", "externalId": "0033.442", "locator": "44v", "status": "candidato", "firstLine": 7437, "lastLine": 7442, "note": "Bloquear como gabarito até resolver glosa no singular versus anotação na primeira pessoa do plural exclusivo."}
+  ]
+}

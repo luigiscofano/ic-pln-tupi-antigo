@@ -1,0 +1,192 @@
+{
+  "lessons": [
+    {
+      "exercises": [
+        {
+          "answer": [
+            "item-1"
+          ],
+          "feedback": "Margem é a faixa de terra junto à água. A canoa é a embarcação que pode passar pelo rio.",
+          "id": "reconhecer-margem",
+          "intent": "recognition",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "Faixa de terra junto ao rio"
+            },
+            {
+              "id": "item-2",
+              "text": "Embarcação pequena"
+            },
+            {
+              "id": "item-3",
+              "text": "Trajeto entre dois lugares"
+            }
+          ],
+          "prompt": "Qual opção explica a palavra destacada?",
+          "sourceIds": [
+            "oficina-pt"
+          ],
+          "stimulus": "Margem",
+          "type": "choice"
+        },
+        {
+          "answer": [
+            "item-2"
+          ],
+          "feedback": "Voltar é ir novamente a um lugar onde já se esteve.",
+          "id": "reconhecer-voltar",
+          "intent": "recognition",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "Passar"
+            },
+            {
+              "id": "item-2",
+              "text": "Voltar"
+            },
+            {
+              "id": "item-3",
+              "text": "Chegar"
+            }
+          ],
+          "prompt": "Qual verbo indica ir novamente a um lugar anterior?",
+          "sourceIds": [
+            "oficina-pt"
+          ],
+          "type": "choice"
+        },
+        {
+          "answer": [
+            "item-1",
+            "item-2",
+            "item-3"
+          ],
+          "feedback": "“A canoa voltou ao rio” indica quem voltou e o destino.",
+          "id": "ordenar-rio",
+          "intent": "ordering",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "A canoa"
+            },
+            {
+              "id": "item-2",
+              "text": "voltou"
+            },
+            {
+              "id": "item-3",
+              "text": "ao rio."
+            }
+          ],
+          "prompt": "Monte a frase: a canoa regressou ao rio.",
+          "sourceIds": [
+            "oficina-pt"
+          ],
+          "type": "order"
+        },
+        {
+          "answer": [
+            "item-2"
+          ],
+          "feedback": "“Na margem” indica onde estava a pedra: na faixa de terra junto à água.",
+          "id": "ler-margem",
+          "intent": "interpretation",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "Na canoa"
+            },
+            {
+              "id": "item-2",
+              "text": "Na margem"
+            },
+            {
+              "id": "item-3",
+              "text": "No fundo do rio"
+            }
+          ],
+          "prompt": "Onde estava a pedra?",
+          "sourceIds": [
+            "oficina-pt"
+          ],
+          "stimulus": "Havia uma pedra na margem.",
+          "type": "choice"
+        },
+        {
+          "answer": [
+            "item-1",
+            "item-2",
+            "item-3"
+          ],
+          "feedback": "“Ao lado do rio” explica por onde passa o caminho.",
+          "id": "ordenar-caminho",
+          "intent": "ordering",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "O caminho"
+            },
+            {
+              "id": "item-2",
+              "text": "passa"
+            },
+            {
+              "id": "item-3",
+              "text": "ao lado do rio."
+            }
+          ],
+          "prompt": "Monte a frase que diz por onde o caminho passa.",
+          "sourceIds": [
+            "oficina-pt"
+          ],
+          "type": "order"
+        },
+        {
+          "answer": [
+            "item-2"
+          ],
+          "feedback": "O verbo “voltou” mostra que a canoa retornou ao rio.",
+          "id": "ler-rio",
+          "intent": "interpretation",
+          "items": [
+            {
+              "id": "item-1",
+              "text": "Ficou na margem"
+            },
+            {
+              "id": "item-2",
+              "text": "Voltou ao rio"
+            },
+            {
+              "id": "item-3",
+              "text": "Passou pela pedra"
+            }
+          ],
+          "prompt": "O que a canoa fez?",
+          "sourceIds": [
+            "oficina-pt"
+          ],
+          "stimulus": "A canoa voltou ao rio.",
+          "type": "choice"
+        }
+      ],
+      "id": "aula-01",
+      "intro": "Use palavras e frases em português para testar como funciona uma lição. Esta oficina não contém material histórico em tupi antigo.",
+      "minutes": 5,
+      "objective": "Experimente três formas de praticar: reconhecer, ordenar e interpretar.",
+      "title": "À margem do rio"
+    }
+  ],
+  "mode": "demo",
+  "schemaVersion": 1,
+  "sources": [
+    {
+      "id": "oficina-pt",
+      "note": "Amostra sintética criada para testar a interface. Não é tupi antigo nem vem de um documento histórico.",
+      "title": "Oficina em português"
+    }
+  ],
+  "version": "oficina-pt-0.1.0"
+}

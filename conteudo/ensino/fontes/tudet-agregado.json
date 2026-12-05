@@ -1,0 +1,22 @@
+{
+  "both_nonempty": 349,
+  "fields": {
+    "text_eng": {
+      "empty_or_absent": 8,
+      "multiple_values": 0,
+      "nonempty": 573,
+      "reference_like": 276
+    },
+    "text_por": {
+      "empty_or_absent": 224,
+      "multiple_values": 3,
+      "nonempty": 357,
+      "reference_like": 0
+    }
+  },
+  "inputSha256": "3b0582646fbb08ce460fba26493411d00af292eafc1a7f1d3fd01d6ff20f595b",
+  "linguisticValidation": false,
+  "pin": "a2a743c31dde84ad2fbb89935335fe3855d51017",
+  "records": 581,
+  "schemaVersion": 1
+}
