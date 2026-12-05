@@ -12,3 +12,9 @@ Créditos específicos constam em [PROCEDENCIA.md](docs/PROCEDENCIA.md). Materia
 A inclusão do projeto de Calebe é documental, por links para a origem. Seu código e a base `dictionary.json` não foram incorporados a esta edição. A autoria do projeto externo permanece atribuída a Calebe, preservados os direitos das fontes lexicográficas.
 
 [Papéis, versão consultada e referência completa](docs/PARCERIAS.md).
+
+## Fase 2 · Conteúdo de demonstração e referências
+
+[Bilingo](https://gpadpoll.github.io/bilingo-portal/) e o [estudo de Gustavo Polleti no PROPOR 2024](https://aclanthology.org/2024.propor-2.5/) são referências metodológicas externas. A prova de conceito analisada é de Guajajara. Não se atribui a seus responsáveis material de tupi antigo criado neste repositório, nem se presume autorização para reutilizar código, imagens ou lições.
+
+A documentação referencia o [TuDeT, cuja licença declarada é CC BY-SA 4.0](https://universaldependencies.org/treebanks/tpn_tudet/index.html), e a [edição de 1595 na BBM-USP](https://digital.bbm.usp.br/handle/bbm/4674). A licença do corpus não redefine direitos de digitalizações, edições, imagens ou tabelas de terceiros. O [registro de proveniência](docs/ensino/dados-e-proveniencia.md) distingue links, material candidato, fixtures e conteúdo didático aprovado. A prévia usa dados sintéticos e não distribui a base lexicográfica integral.
