@@ -1,5 +1,9 @@
 # Documentação
 
+## Ensino interativo · Fase 2
+
+O novo trabalho começa pelo [registro da linha de base](ensino/BASELINE.md). Os documentos abaixo continuam descrevendo a Fase 1.
+
 [Início](../README.md) · [Como executar](../README.md#como-executar) · [Aprendizagem](../README.md#o-que-desenvolvi-e-aprendi) · [Estado atual](../README.md#estado-atual)
 
 > **Nesta área:** guias de arquitetura, reprodução, decisões e evidências; os exemplos executáveis e o estado consolidado estão na raiz.
