@@ -1,0 +1,382 @@
+{
+  "examples": [
+    {
+      "externalId": "oficina-ex-rio",
+      "id": "ex-rio",
+      "language": "pt-BR",
+      "locator": "Oficina: frase 1",
+      "raw": "A canoa voltou ao rio.",
+      "sourceId": "oficina-pt"
+    },
+    {
+      "externalId": "oficina-ex-margem",
+      "id": "ex-margem",
+      "language": "pt-BR",
+      "locator": "Oficina: frase 2",
+      "raw": "Havia uma pedra na margem.",
+      "sourceId": "oficina-pt"
+    },
+    {
+      "externalId": "oficina-ex-caminho",
+      "id": "ex-caminho",
+      "language": "pt-BR",
+      "locator": "Oficina: frase 3",
+      "raw": "O caminho passa ao lado do rio.",
+      "sourceId": "oficina-pt"
+    }
+  ],
+  "exercises": [
+    {
+      "answer": [
+        "item-1"
+      ],
+      "exampleIds": [],
+      "feedback": "Margem é a faixa de terra junto à água. A canoa é a embarcação que pode passar pelo rio.",
+      "id": "reconhecer-margem",
+      "intent": "recognition",
+      "items": [
+        {
+          "id": "item-1",
+          "text": "Faixa de terra junto ao rio"
+        },
+        {
+          "id": "item-2",
+          "text": "Embarcação pequena"
+        },
+        {
+          "id": "item-3",
+          "text": "Trajeto entre dois lugares"
+        }
+      ],
+      "prompt": "Qual opção explica a palavra destacada?",
+      "senseIds": [
+        "margem-1",
+        "canoa-1",
+        "rio-1"
+      ],
+      "sourceIds": [
+        "oficina-pt"
+      ],
+      "stimulus": "Margem",
+      "type": "choice"
+    },
+    {
+      "answer": [
+        "item-2"
+      ],
+      "exampleIds": [],
+      "feedback": "Voltar é ir novamente a um lugar onde já se esteve.",
+      "id": "reconhecer-voltar",
+      "intent": "recognition",
+      "items": [
+        {
+          "id": "item-1",
+          "text": "Passar"
+        },
+        {
+          "id": "item-2",
+          "text": "Voltar"
+        },
+        {
+          "id": "item-3",
+          "text": "Chegar"
+        }
+      ],
+      "prompt": "Qual verbo indica ir novamente a um lugar anterior?",
+      "senseIds": [
+        "voltar-1"
+      ],
+      "sourceIds": [
+        "oficina-pt"
+      ],
+      "type": "choice"
+    },
+    {
+      "answer": [
+        "item-1",
+        "item-2",
+        "item-3"
+      ],
+      "exampleIds": [
+        "ex-rio"
+      ],
+      "feedback": "“A canoa voltou ao rio” indica quem voltou e o destino.",
+      "id": "ordenar-rio",
+      "intent": "ordering",
+      "items": [
+        {
+          "id": "item-1",
+          "text": "A canoa"
+        },
+        {
+          "id": "item-2",
+          "text": "voltou"
+        },
+        {
+          "id": "item-3",
+          "text": "ao rio."
+        }
+      ],
+      "prompt": "Monte a frase: a canoa regressou ao rio.",
+      "senseIds": [
+        "canoa-1",
+        "voltar-1",
+        "rio-1"
+      ],
+      "sourceIds": [
+        "oficina-pt"
+      ],
+      "type": "order"
+    },
+    {
+      "answer": [
+        "item-2"
+      ],
+      "exampleIds": [
+        "ex-margem"
+      ],
+      "feedback": "“Na margem” indica onde estava a pedra: na faixa de terra junto à água.",
+      "id": "ler-margem",
+      "intent": "interpretation",
+      "items": [
+        {
+          "id": "item-1",
+          "text": "Na canoa"
+        },
+        {
+          "id": "item-2",
+          "text": "Na margem"
+        },
+        {
+          "id": "item-3",
+          "text": "No fundo do rio"
+        }
+      ],
+      "prompt": "Onde estava a pedra?",
+      "senseIds": [
+        "pedra-1",
+        "margem-1"
+      ],
+      "sourceIds": [
+        "oficina-pt"
+      ],
+      "stimulus": "Havia uma pedra na margem.",
+      "type": "choice"
+    },
+    {
+      "answer": [
+        "item-1",
+        "item-2",
+        "item-3"
+      ],
+      "exampleIds": [
+        "ex-caminho"
+      ],
+      "feedback": "“Ao lado do rio” explica por onde passa o caminho.",
+      "id": "ordenar-caminho",
+      "intent": "ordering",
+      "items": [
+        {
+          "id": "item-1",
+          "text": "O caminho"
+        },
+        {
+          "id": "item-2",
+          "text": "passa"
+        },
+        {
+          "id": "item-3",
+          "text": "ao lado do rio."
+        }
+      ],
+      "prompt": "Monte a frase que diz por onde o caminho passa.",
+      "senseIds": [
+        "caminho-1",
+        "rio-1"
+      ],
+      "sourceIds": [
+        "oficina-pt"
+      ],
+      "type": "order"
+    },
+    {
+      "answer": [
+        "item-2"
+      ],
+      "exampleIds": [
+        "ex-rio"
+      ],
+      "feedback": "O verbo “voltou” mostra que a canoa retornou ao rio.",
+      "id": "ler-rio",
+      "intent": "interpretation",
+      "items": [
+        {
+          "id": "item-1",
+          "text": "Ficou na margem"
+        },
+        {
+          "id": "item-2",
+          "text": "Voltou ao rio"
+        },
+        {
+          "id": "item-3",
+          "text": "Passou pela pedra"
+        }
+      ],
+      "prompt": "O que a canoa fez?",
+      "senseIds": [
+        "canoa-1",
+        "voltar-1",
+        "rio-1"
+      ],
+      "sourceIds": [
+        "oficina-pt"
+      ],
+      "stimulus": "A canoa voltou ao rio.",
+      "type": "choice"
+    }
+  ],
+  "lemmas": [
+    {
+      "id": "rio",
+      "language": "pt-BR",
+      "locator": "Oficina: vocabulário 1",
+      "nfc": "rio",
+      "raw": "rio",
+      "sourceId": "oficina-pt",
+      "spelling": "português brasileiro, demonstração"
+    },
+    {
+      "id": "margem",
+      "language": "pt-BR",
+      "locator": "Oficina: vocabulário 2",
+      "nfc": "margem",
+      "raw": "margem",
+      "sourceId": "oficina-pt",
+      "spelling": "português brasileiro, demonstração"
+    },
+    {
+      "id": "canoa",
+      "language": "pt-BR",
+      "locator": "Oficina: vocabulário 3",
+      "nfc": "canoa",
+      "raw": "canoa",
+      "sourceId": "oficina-pt",
+      "spelling": "português brasileiro, demonstração"
+    },
+    {
+      "id": "caminho",
+      "language": "pt-BR",
+      "locator": "Oficina: vocabulário 4",
+      "nfc": "caminho",
+      "raw": "caminho",
+      "sourceId": "oficina-pt",
+      "spelling": "português brasileiro, demonstração"
+    },
+    {
+      "id": "pedra",
+      "language": "pt-BR",
+      "locator": "Oficina: vocabulário 5",
+      "nfc": "pedra",
+      "raw": "pedra",
+      "sourceId": "oficina-pt",
+      "spelling": "português brasileiro, demonstração"
+    },
+    {
+      "id": "voltar",
+      "language": "pt-BR",
+      "locator": "Oficina: vocabulário 6",
+      "nfc": "voltar",
+      "raw": "voltar",
+      "sourceId": "oficina-pt",
+      "spelling": "português brasileiro, demonstração"
+    }
+  ],
+  "lessons": [
+    {
+      "exerciseIds": [
+        "reconhecer-margem",
+        "reconhecer-voltar",
+        "ordenar-rio",
+        "ler-margem",
+        "ordenar-caminho",
+        "ler-rio"
+      ],
+      "id": "aula-01",
+      "intro": "Use palavras e frases em português para testar como funciona uma lição. Esta oficina não contém material histórico em tupi antigo.",
+      "minutes": 5,
+      "objective": "Experimente três formas de praticar: reconhecer, ordenar e interpretar.",
+      "prerequisiteIds": [],
+      "title": "À margem do rio"
+    }
+  ],
+  "occurrences": [
+    {
+      "annotationLemma": "canoa",
+      "certainty": "nao_avaliada",
+      "exampleId": "ex-rio",
+      "id": "token-ex-rio-canoa",
+      "lemmaId": "canoa",
+      "position": 2,
+      "senseId": "canoa-1",
+      "surface": "canoa"
+    }
+  ],
+  "purpose": "demo",
+  "reviews": [],
+  "schemaVersion": 1,
+  "senses": [
+    {
+      "gloss": "curso de água",
+      "id": "rio-1",
+      "language": "pt-BR",
+      "lemmaId": "rio",
+      "sourceId": "oficina-pt"
+    },
+    {
+      "gloss": "faixa de terra junto ao rio",
+      "id": "margem-1",
+      "language": "pt-BR",
+      "lemmaId": "margem",
+      "sourceId": "oficina-pt"
+    },
+    {
+      "gloss": "embarcação pequena",
+      "id": "canoa-1",
+      "language": "pt-BR",
+      "lemmaId": "canoa",
+      "sourceId": "oficina-pt"
+    },
+    {
+      "gloss": "trajeto para ir de um lugar a outro",
+      "id": "caminho-1",
+      "language": "pt-BR",
+      "lemmaId": "caminho",
+      "sourceId": "oficina-pt"
+    },
+    {
+      "gloss": "pedaço de rocha",
+      "id": "pedra-1",
+      "language": "pt-BR",
+      "lemmaId": "pedra",
+      "sourceId": "oficina-pt"
+    },
+    {
+      "gloss": "ir novamente a um lugar anterior",
+      "id": "voltar-1",
+      "language": "pt-BR",
+      "lemmaId": "voltar",
+      "sourceId": "oficina-pt"
+    }
+  ],
+  "sources": [
+    {
+      "creator": "Equipe do protótipo",
+      "id": "oficina-pt",
+      "note": "Amostra sintética criada para testar a interface. Não é tupi antigo nem vem de um documento histórico.",
+      "rights": "demonstracao",
+      "title": "Oficina em português"
+    }
+  ],
+  "version": "oficina-pt-0.1.0"
+}

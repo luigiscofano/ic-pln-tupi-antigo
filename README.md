@@ -3,7 +3,7 @@
 ## Duas fases da pesquisa
 
 - **Fase 1: dicionário, OCR e validação lexicográfica.** [Guia da pesquisa existente](docs/README.md).
-- **Fase 2: ensino interativo.** [Linha de base](docs/ensino/BASELINE.md) e plano de implementação em propostas separadas. Nenhuma lição oficial publicada.
+- **Fase 2: ensino interativo.** [Linha de base](docs/ensino/BASELINE.md) e plano de implementação em propostas separadas. Nenhuma lição oficial publicada. [Dados e curadoria](conteudo/ensino/README.md).
 
 > Pesquisa e ferramentas Python para digitalizar, estruturar e revisar dados lexicográficos de Tupi Antigo, preservando fontes, Unicode, incertezas e decisões de revisão.
 
