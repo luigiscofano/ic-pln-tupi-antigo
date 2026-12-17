@@ -245,7 +245,7 @@ A orientação desta IC é de **Marcelo Finger**. A parceria acadêmica com **Ca
 <details>
 <summary>Expandir autoria, referências e licença</summary>
 
-**Luigi Scofano de Araujo · Engenharia de Computação, Poli-USP · USP 13680334.** Fontes recuperadas, componentes de terceiros e trabalhos em grupo mantêm os créditos indicados nos arquivos e na documentação.
+**Luigi Scofano de Araujo · Engenharia de Computação, Poli-USP.** Fontes recuperadas, componentes de terceiros e trabalhos em grupo mantêm os créditos indicados nos arquivos e na documentação.
 
 [Direitos e créditos](DIREITOS_E_CREDITOS.md) · [Procedência](docs/PROCEDENCIA.md) · [Como contribuir](CONTRIBUTING.md) · [Mudanças](CHANGELOG.md)
 
