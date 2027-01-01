@@ -1,5 +1,7 @@
 # Experimentos e critérios de aceitação
 
+[Pesquisa aplicada · OCR e tradução](pesquisa/traducao.md)
+
 ## Exercício guiado
 
 Execute os exemplos de [INSTALACAO.md](INSTALACAO.md) e anote a previsão antes de rodar. A saída só conta como evidência depois de comparada com o contrato de [ARQUITETURA.md](ARQUITETURA.md).

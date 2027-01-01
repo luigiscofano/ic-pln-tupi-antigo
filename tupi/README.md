@@ -1,5 +1,7 @@
 # Biblioteca de auditoria
 
+[Pesquisa aplicada · OCR e tradução](pesquisa/README.md)
+
 [Início](../README.md) · [Como executar](../README.md#como-executar) · [Aprendizagem](../README.md#o-que-desenvolvi-e-aprendi) · [Estado atual](../README.md#estado-atual)
 
 > **Nesta área:** preservação Unicode, auditoria, métricas, OCR opcional e heurísticas explícitas; o importador padrão mantém a forma original.

@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fila de conferência | IC Tupi Antigo</title>
+<style>
+ body {{max-width: 1100px; margin: auto; padding: 4%; color: #163832;
+       background: #f7f5ee; font: 16px/1.5 system-ui,sans-serif}}
+ h1 {{font: 42px Georgia,serif; margin: 10px 0}}
+ table {{border-collapse: collapse; width: 100%; background: white}}
+ th,td {{padding: 10px; border-bottom: 1px solid #ddded4; text-align:left}}
+ thead {{position:sticky;top:0; background: #124940;color: white}}
+ tbody tr:nth-child(even) {{background: #eef2eb}}
+ .tabela {{overflow:auto; max-height:70vh}}
+ details {{overflow-wrap:anywhere}}
+ select,input {{font: inherit; padding: 9px;max-width:100%}}
+ output {{padding: 6px;font-weight:bold}}
+</style>
+<small>USP · IC TUPI ANTIGO / 01 JAN 2027</small>
+<h1>{pendentes} linhas para conferir</h1>
+<p>{total} registros examinados. A primeira coluna é o número da linha no
+XLSX ou o identificador no TSV. Cada posição indica página, coluna e linha
+do PDF. Confira a imagem antes de associar um verbete.</p>
+<p>Comece pelas células sinalizadas. As formas repetidas podem ser homógrafos.
+Uma linha pode ter vários alertas. A busca abaixo filtra somente as pendências.</p>
+<details><summary>Resultado do cotejo de todas as linhas</summary>
+<ul>
+{resumo}
+</ul>
+<p>As sugestões dependem da heurística de início e da cobertura das fontes.
+Não são métricas de acurácia.</p>
+<p>SHA-256 da tabela · {base}</p>
+<p>SHA-256 do PDF · {pdf}</p>
+</details>
+<p><select aria-label="Filtrar alerta" id="filtro">
+<option value="">Todos os alertas</option>
+{opcoes}
+</select>
+<input id="linha" aria-label="Linha ou ID" placeholder="Linha ou ID exato">
+<output>{pendentes} registros</output></p>
+<div class="tabela"><table><thead><tr><th>Linha ou ID</th><th>Conferir</th>
+<th>Célula</th><th>Cotejo</th><th>Posição sugerida</th></tr></thead>
+<tbody>
+{linhas}
+</tbody></table></div>
+<script>
+  const filtro = document.querySelector("#filtro");
+  const linha = document.querySelector("#linha");
+  function atualizar() {{
+    let total = 0;
+    for (const registro of document.querySelectorAll("tbody tr")) {{
+      const alerta = registro.cells[1].textContent.includes(filtro.value);
+      const numero = registro.cells[0].textContent;
+      registro.hidden = !alerta || (linha.value !== "" && linha.value !== numero);
+      if (!registro.hidden) total++;
+    }}
+    document.querySelector("output").textContent = total + " registros";
+  }}
+  filtro.onchange = atualizar;
+  linha.oninput = atualizar;
+</script>
+</html>

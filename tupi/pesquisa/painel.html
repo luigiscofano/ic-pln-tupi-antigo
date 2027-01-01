@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy"
+      content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Revisão de páginas · IC Tupi Antigo</title>
+<style>
+  * { box-sizing: border-box }
+  body { margin: auto; max-width: 970px; padding: 4%; background: #f7f5ee;
+         color: #173832; font: 16px/1.5 system-ui, sans-serif }
+  h1 { font: 600 clamp(28px,5vw,44px) Georgia,serif; margin: 8px 0 }
+  header, nav, .campos { display: flex; flex-wrap: wrap; align-items: center; gap: 10px }
+  article { padding: 16px; background: white; border-left: 4px solid #94b6a9;
+            border-radius: 6px; margin: 12px 0 }
+  article:focus-within { border-color: #bd6318 }
+  input, button, select { font: inherit; padding: 9px; border: 1px solid #839f97;
+                         border-radius: 5px; max-width: 100%; background: white }
+  button { background: #135247; color: white; cursor: pointer }
+  button:disabled { opacity: .45; cursor: default }
+  .campos input { flex: 1 1 280px }
+  .leitura { overflow-wrap: anywhere; font: 20px/1.45 Georgia,serif }
+  small, output { color: #315f55; font-weight: 600 }
+  #aviso { color: #8b3a0c }
+</style>
+<header>
+  <small>USP · IC EM TUPI ANTIGO / CONFERÊNCIA DOCUMENTAL</small>
+</header>
+<h1>Revisão de páginas</h1>
+<p>Confira o PDF ao lado. O local indica página do arquivo, coluna e linha.
+   As posições seguem a camada OCR. Compare também o que ficou fora dela.</p>
+<details>
+  <summary>Como classificar e salvar</summary>
+  <p>Marque o início de cada verbete. Use “Continuar” apenas quando o início e
+     todas as linhas intermediárias estiverem marcados. Ignore cabeçalhos e
+     rodapés explicitamente. Isole fragmentos incertos. Preencha a transcrição
+     completa inclusive para uma linha correta se quiser incluí-la no CER.</p>
+  <p>Exporte antes de sair. O arquivo guarda somente as decisões desta sessão.
+     Para retomar, importe o JSON salvo. A importação substitui a sessão.</p>
+</details>
+<p id="aviso"></p>
+<nav aria-label="Páginas">
+  <button id="voltar">Anterior</button>
+  <label>Página <select id="pagina"></select></label>
+  <button id="avancar">Próxima</button>
+  <button id="salvar">Exportar decisões</button>
+  <output id="total"></output>
+</nav>
+<p><label>Retomar <input id="arquivo" type="file" accept=".json"></label></p>
+<main></main>
+<script id="dados" type="application/json">__PACOTE__</script>
+<script>
+  "use strict";
+  const obter = id => document.getElementById(id);
+  const {linhas, sem_texto, ...origem} = JSON.parse(obter("dados").textContent);
+  const [inicio, fim] = origem.intervalo;
+  const porLocal = new Map(linhas.map(item => [item.local, item]));
+  const pagina = obter("pagina");
+  const acoes = {
+    "": "Pendente", inicio: "Início", continuar: "Continuar",
+    ignorar: "Ignorar", isolar: "Isolar"
+  };
+  let decisoes = new Map();
+  let alterado = false;
+
+  for (let n = inicio; n <= fim; n++) pagina.add(new Option(n, n));
+
+  function contar() {
+    obter("total").textContent = decisoes.size + " de " + linhas.length + " classificadas";
+  }
+
+  function cartao(item) {
+    const caixa = document.createElement("article");
+    const rotulo = document.createElement("small");
+    const texto = document.createElement("p");
+    const campos = document.createElement("div");
+    const acao = document.createElement("select");
+    const campo = document.createElement("input");
+    const atual = decisoes.get(item.local);
+    rotulo.textContent = item.local + (item.borda ? " · Borda" : "")
+      + (item.cruza_corte ? " · Verificar coluna" : "");
+    texto.className = "leitura";
+    texto.textContent = item.texto;
+    campos.className = "campos";
+    for (const [valor, nome] of Object.entries(acoes)) acao.add(new Option(nome, valor));
+    acao.value = atual?.acao ?? "";
+    campo.value = atual?.referencia ?? "";
+    campo.placeholder = "Transcrição conferida (opcional)";
+    campo.disabled = !acao.value;
+    campo.setAttribute("aria-label", "Transcrição " + item.local);
+    acao.setAttribute("aria-label", "Decisão " + item.local);
+
+    function atualizar() {
+      alterado = true;
+      campo.disabled = !acao.value;
+      if (acao.value) {
+        decisoes.set(item.local, {
+          local: item.local, texto: item.texto, acao: acao.value, referencia: campo.value
+        });
+      } else {
+        decisoes.delete(item.local);
+        campo.value = "";
+      }
+      contar();
+    }
+    acao.onchange = atualizar;
+    campo.oninput = atualizar;
+    campos.append(acao, campo);
+    caixa.append(rotulo, texto, campos);
+    return caixa;
+  }
+
+  function mostrar() {
+    const numero = Number(pagina.value);
+    const lista = linhas.filter(item => item.pagina === numero);
+    obter("voltar").disabled = numero === inicio;
+    obter("avancar").disabled = numero === fim;
+    obter("aviso").textContent = sem_texto.includes(numero)
+      ? "Sem texto extraível. Confira a imagem original."
+      : "Apenas as linhas exibidas entram na revisão. Salve antes de fechar.";
+    document.querySelector("main").replaceChildren(...lista.map(cartao));
+    contar();
+  }
+
+  pagina.onchange = mostrar;
+  obter("voltar").onclick = () => { pagina.selectedIndex--; mostrar(); };
+  obter("avancar").onclick = () => { pagina.selectedIndex++; mostrar(); };
+  obter("salvar").onclick = () => {
+    const pacote = {...origem, decisoes: [...decisoes.values()]};
+    const arquivo = new Blob([JSON.stringify(pacote, null, 2)], {type: "application/json"});
+    const link = document.createElement("a");
+    link.href = URL.createObjectURL(arquivo);
+    link.download = "revisao.json";
+    link.click();
+    setTimeout(() => URL.revokeObjectURL(link.href), 2000);
+    alterado = false;
+  };
+
+  // Só substitui a sessão se o arquivo inteiro pertencer à mesma extração.
+  obter("arquivo").onchange = async evento => {
+    const arquivo = evento.target.files[0];
+    if (!arquivo) return;
+    try {
+      const dados = JSON.parse(await arquivo.text());
+      for (const chave of Object.keys(origem)) {
+        if (JSON.stringify(origem[chave]) !== JSON.stringify(dados[chave])) {
+          throw new Error();
+        }
+      }
+      const novas = new Map();
+      for (const item of dados.decisoes) {
+        if (!porLocal.has(item.local) || novas.has(item.local)
+            || porLocal.get(item.local).texto !== item.texto
+            || !item.acao || !Object.hasOwn(acoes, item.acao)
+            || typeof item.referencia !== "string") throw new Error();
+        novas.set(item.local, item);
+      }
+      if (alterado && !confirm("Substituir as decisões ainda não exportadas?")) return;
+      decisoes = novas;
+      alterado = false;
+      mostrar();
+    } catch {
+      alert("Revisão incompatível. Confira a versão, o recorte e as linhas.");
+    } finally {
+      evento.target.value = "";
+    }
+  };
+  window.onbeforeunload = evento => {
+    if (alterado) evento.preventDefault();
+  };
+  mostrar();
+</script>
+</html>

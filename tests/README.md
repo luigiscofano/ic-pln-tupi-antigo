@@ -1,5 +1,7 @@
 # Testes e critérios de aprovação
 
+[Pesquisa aplicada · OCR e tradução](../docs/pesquisa/README.md)
+
 > **Fase 2:** os [testes do piloto](../docs/ensino/testes-e-publicacao.md) cobrem contrato e dados, motor web e navegação, sem tomar a demo antiga como corpus validado.
 
 

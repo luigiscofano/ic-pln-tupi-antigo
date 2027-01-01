@@ -4,3 +4,7 @@ __pycache__/
 *.class
 .venv/
 .DS_Store
+
+# Cópias locais, referências humanas e resultados de pesquisa.
+/privado/
+/local/

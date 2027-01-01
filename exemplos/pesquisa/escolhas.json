@@ -1,0 +1,24 @@
+[
+  {
+    "registro": "1",
+    "id": "demo-1",
+    "local": "TSV fictício, página 1, linha 1",
+    "glosa": "Exemplo fictício",
+    "classe": "classe simulada",
+    "revisao": "Simulação técnica. Sem validação linguística.",
+    "status": "revisado",
+    "variedade": "tpn",
+    "uso_local": true
+  },
+  {
+    "registro": "2",
+    "id": "demo-2",
+    "local": "TSV fictício, página 1, linha 2",
+    "glosa": "Outro sentido fictício",
+    "classe": "outra classe simulada",
+    "revisao": "Simulação técnica. Sem validação linguística.",
+    "status": "revisado",
+    "variedade": "tpn",
+    "uso_local": true
+  }
+]

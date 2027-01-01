@@ -1,5 +1,11 @@
 # Mudanças
 
+## Pesquisa aplicada · 01/01/2027
+
+- Extração posicional, cotejo XLSX e revisão local de fragmentos.
+- Recuperação lexical nas duas direções e avaliação cega pareada.
+- [Métodos, comandos e limites](docs/pesquisa/README.md).
+
 ## Documentação — 31/10/2026
 
 - Inclusão do projeto de Calebe Rezende, com links para o dicionário e seu repositório original.
