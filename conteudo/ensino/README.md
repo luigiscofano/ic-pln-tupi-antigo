@@ -35,10 +35,20 @@ A versão inspecionada foi o XLSX de cinco colunas, aba `Dicionario`, modificado
 | `EXPLICAÇÃO PTBR` | Nota explicativa; valor não validado |
 | `ID_FONTE_ESTAVEL` | Coluna proposta, **não existe no XLSX**; acrescente a um TSV local depois de conferir as chaves |
 
+### Identificação local antes da importação
+
+Siga o [guia de IDs persistentes](chaves/README.md) para iniciar com uma cópia privada, resolver ambiguidades e atualizar sem perder as chaves. O exemplo parte de uma cópia autorizada e exige uma pasta de destino nova.
+
+```sh
+python scripts/ensino/chaves.py iniciar --entrada privado/copia.xlsx --edicao "referencia-local-da-edicao" --mapa conteudo/ensino/fontes/carvalho-navarro-mapa.json --saida privado/v001
+```
+
+Guarde o registro e o TSV de cada lote completo. Use `atualizar` nas próximas versões. Se houver pendências, confira o relatório e o modelo de decisões antes de importar. Nunca versione o registro, a planilha, os relatórios ou os candidatos reais.
+
 Provisione os IDs numa tabela controlada, amarrando cada chave a edição/localização/entrada ou a um ID manual persistente. Não use a ordem atual das linhas nem a escrita da palavra como identidade; homógrafos ficam separados. Exporte um TSV UTF-8 **local** da cópia autorizada, sem sobrescrever o XLSX, e execute:
 
 ```sh
-python scripts/ensino/preparar.py import-tsv --input CAMINHO.tsv --column-map conteudo/ensino/fontes/carvalho-navarro-mapa.json --source-id carvalho-navarro --output build/ensino/carvalho-candidatos.json
+python scripts/ensino/preparar.py import-tsv --input privado/v001/candidatos.tsv --column-map conteudo/ensino/fontes/carvalho-navarro-mapa.json --source-id carvalho-navarro --output privado/v001/carvalho-candidatos.json
 python scripts/ensino/preparar.py import-conllu --input CAMINHO.conllu --source-id tudet --pin a2a743c31dde84ad2fbb89935335fe3855d51017 --expect-blob 00e2e1b589d4371f64666d8b0c5018032a02b513 --output build/ensino/tudet-candidatos.json
 ```
 
