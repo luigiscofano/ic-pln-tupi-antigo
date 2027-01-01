@@ -13,6 +13,7 @@ from openpyxl import Workbook
 from tupi.pesquisa.cotejo import comparar
 from tupi.pesquisa.curadoria import selecionar
 from tupi.pesquisa.experimento import apurar, cegar
+from tupi.pesquisa.fila import gerar_fila
 from tupi.pesquisa.fontes import importar, ler_json
 from tupi.pesquisa.lexico import consultar, criar_indice, preparar
 from tupi.pesquisa.paginas import extrair_linhas, propor
@@ -130,6 +131,21 @@ class PaginasTest(unittest.TestCase):
         candidato, = comparar(itens, self.documento)["candidatos"]
         self.assertFalse(candidato["pagina_confirmada"])
         self.assertEqual(candidato["estado"], "espacos_no_hifen")
+
+    def test_fila_escapa_ids_e_omite_verbetes(self):
+        itens = [{"id": "<script>", "lemma_nfc": "palavra reservada"}]
+        auditoria = {
+            "sha256": "teste",
+            "alerts": [{"id": "<script>", "flags": ["missing_pt"]}],
+            "por_alerta": {"missing_pt": 1},
+        }
+        with TemporaryDirectory() as pasta:
+            destino = Path(pasta) / "fila.html"
+            cotejo = comparar(itens, self.documento)
+            gerar_fila(itens, auditoria, cotejo, destino)
+            html = destino.read_text(encoding="utf-8")
+            self.assertIn("&lt;script&gt;", html)
+            self.assertNotIn("palavra reservada", html)
 
     def test_painel_nao_injeta_html(self):
         ataque = "</script><script>alert(1)</script>"

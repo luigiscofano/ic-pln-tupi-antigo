@@ -77,7 +77,7 @@ O CER em NFC soma edições e divide pelo total de caracteres transcritos.
 Para incluir uma leitura correta no denominador, transcreva-a também.
 A exatidão das linhas com diacríticos mede a linha inteira, não só os sinais.
 Sem denominador, a medida é nula. Uma entrada totalmente omitida pelo OCR
-precisa de inventário visual separado. Não entra por mágica no F1 por linha.
+precisa de inventário visual separado. O F1 por linha não mede essa omissão.
 
 ## 3. Cruzar a planilha com o PDF
 
@@ -93,6 +93,8 @@ de acepção. Células de fórmula ou erro são sinalizadas e bloqueiam a seleç
 
 - `registros.jsonl` conserva os textos. A página da obra continua desconhecida
   para uma linha do XLSX. `auditoria.json` relaciona os alertas por ID.
+- `fila.html` organiza as linhas com alertas por prioridade. Filtre por
+  problema ou localizador. A fila não contém glosas nem substitui a tabela.
 - `cotejo.json` lista candidatos com igualdade em NFC, sem remover acentos.
   Se houver repetição em uma das fontes, o caso é ambíguo. Se a busca exata
   falhar, uma segunda tentativa ignora somente espaços adjacentes a hífens.

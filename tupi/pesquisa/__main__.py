@@ -10,6 +10,7 @@ from tupi import exportar_jsonl
 from .cotejo import comparar
 from .curadoria import selecionar
 from .experimento import apurar, cegar
+from .fila import gerar_fila
 from .fontes import gravar, importar, ler_json
 from .lexico import DIRECOES, preparar
 from .paginas import ler_pdf
@@ -24,6 +25,7 @@ def auditar_base(args):
     if args.documento:
         cotejo = comparar(registros, ler_json(args.documento))
         gravar(args.saida / "cotejo.json", cotejo)
+        gerar_fila(registros, relatorio, cotejo, args.saida / "fila.html")
     return {k: v for k, v in relatorio.items() if k != "alerts"}
 
 
@@ -119,8 +121,9 @@ def main():
         # Evita sobrescrever uma rodada ou uma revisão humana.
         args.saida.mkdir(parents=True, exist_ok=False)
         resultado = args.executar(args)
-    except (ValueError, OSError, KeyError, TypeError,
-            subprocess.SubprocessError) as erro:
+    except (
+        ValueError, OSError, KeyError, TypeError, subprocess.SubprocessError
+    ) as erro:
         parser.error(str(erro))
     print(json.dumps(resultado, ensure_ascii=False, indent=2))
 
