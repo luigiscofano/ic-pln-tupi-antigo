@@ -1,0 +1,6 @@
+[
+  {"id": "s1", "grupo": "A", "traducao": "[INCERTO]"},
+  {"id": "s1", "grupo": "B", "traducao": "Exemplo fictício termo"},
+  {"id": "s2", "grupo": "A", "traducao": "Sentido de teste"},
+  {"id": "s2", "grupo": "B", "traducao": "Outro sentido fictício!"}
+]

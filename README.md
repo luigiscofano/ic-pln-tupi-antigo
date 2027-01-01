@@ -7,6 +7,15 @@
 | **Fase 1 · Dicionário, OCR e validação lexicográfica** | Pipeline Python, dados fictícios, notebook e acervo de pesquisa | [Executar a Fase 1](#como-executar) · [Metodologia](docs/METODOLOGIA.md) |
 | **Fase 2 · Ensino interativo de Tupi Antigo** | Piloto técnico de lições curtas, fluxo de revisão e pacote didático reproduzível | [Executar a Fase 2](docs/ensino/README.md#executar-o-piloto) · [Estado e limites](#fase-2-ensino-interativo) |
 
+**[Laboratório de OCR e tradução](docs/pesquisa/README.md)** ·
+[Executar a demonstração](exemplos/pesquisa/README.md) ·
+[Fundamentação e créditos](docs/pesquisa/referencias.md)
+
+O laboratório permite conferir bordas de página, documentar continuações,
+cruzar lemas com a planilha e montar uma comparação cega de tradução com e
+sem apoio do dicionário. Funciona localmente e usa material fictício na demo.
+A geração de traduções e a validação por especialistas são etapas externas.
+
 ![Visão geral de IC · Dicionário de Tupi Antigo, OCR e revisão de dados](assets/capa.svg)
 
 [![Verificação](https://github.com/luigiscofano/ic-pln-tupi-antigo/actions/workflows/verificacao.yml/badge.svg?branch=main)](https://github.com/luigiscofano/ic-pln-tupi-antigo/actions/workflows/verificacao.yml)
@@ -202,7 +211,7 @@ A pesquisa reúne digitalização, extração e estruturação lexicográfica, t
 | Disponível | Limite / evolução |
 | --- | --- |
 | Pipeline, auditoria e exportação | Demonstração sintética, sem corpus completo distribuído |
-| Doze testes, notebook e teste XLSX/CSV | Evidência funcional dos casos exercitados |
+| Testes do núcleo e da pesquisa, notebook e teste XLSX/CSV | Evidência funcional dos casos exercitados |
 | Colab e regras recuperadas | Sem validação linguística independente de todas as transformações |
 | Adaptador OCR e protocolo de revisão de LLM | Sem benchmark real do dicionário, fine-tuning ou integração automática de LLM |
 

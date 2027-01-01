@@ -1,5 +1,7 @@
 # Documentação
 
+[Pesquisa aplicada · OCR e tradução](pesquisa/README.md)
+
 [Início](../README.md) · [Fase 1: execução](../README.md#como-executar) · [Fase 2: execução](ensino/README.md#executar-o-piloto)
 
 ## Fase 2 · Ensino interativo
