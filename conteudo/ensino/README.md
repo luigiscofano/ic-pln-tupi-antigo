@@ -45,6 +45,8 @@ python scripts/ensino/chaves.py iniciar --entrada privado/copia.xlsx --edicao "r
 
 Guarde o registro e o TSV de cada lote completo. Use `atualizar` nas próximas versões. Se houver pendências, confira o relatório e o modelo de decisões antes de importar. Nunca versione o registro, a planilha, os relatórios ou os candidatos reais.
 
+Veja o [cotejo documental e a verificação local](chaves/cotejo.md) para conferir a reincorporação de candidatos. Na rodada de 11 casos, oito retornaram à cópia privada e três permaneceram em revisão.
+
 Provisione os IDs numa tabela controlada, amarrando cada chave a edição/localização/entrada ou a um ID manual persistente. Não use a ordem atual das linhas nem a escrita da palavra como identidade; homógrafos ficam separados. Exporte um TSV UTF-8 **local** da cópia autorizada, sem sobrescrever o XLSX, e execute:
 
 ```sh

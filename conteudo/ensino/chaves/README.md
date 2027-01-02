@@ -105,6 +105,10 @@ Registre uma justificativa verificável em `motivo`. Se o caso não estiver reso
 - O aviso `prefixo_de_formula` identifica textos iniciados por `=`, `+`, `-` ou `@` após espaços. **Não abra o TSV bruto diretamente em planilhas.** Use editor de texto ou leitor TSV sem execução de fórmulas. Os valores não recebem apóstrofos artificiais.
 - TSV, decisões, relatórios, registros e JSON de importação são privados. Os hashes de formas podem permitir identificar palavras por comparação. Não envie esses arquivos ao GitHub, ao app ou à pasta de distribuição.
 
+## Conferir reincorporações
+
+Se uma revisão recuperou entradas da tabela inicial que estavam ausentes da última consolidada, siga o [roteiro de cotejo](cotejo.md). O verificador compara os IDs, os campos e a fila de revisão com a importação em memória.
+
 ## Importar no projeto
 
 Exemplo a partir da raiz do projeto com um lote completo em `privado/v001`. Escolha um caminho **ainda inexistente** para o JSON. O comando do projeto pode sobrescrever a própria saída.

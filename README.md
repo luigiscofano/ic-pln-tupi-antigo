@@ -47,7 +47,7 @@ A geração de traduções e a validação por especialistas são etapas externa
 <details>
 <summary>Fontes, dados, validações e resultados</summary>
 
-[Conteúdo e comandos de curadoria](conteudo/ensino/README.md) · [IDs persistentes da tabela Carvalho–Navarro](conteudo/ensino/chaves/README.md) · [Dados e proveniência](docs/ensino/dados-e-proveniencia.md) · [Protocolo de revisão](docs/ensino/protocolo-de-revisao.md) · [Auditoria e avaliação](docs/ensino/analise-e-avaliacao.md) · [Testes e publicação](docs/ensino/testes-e-publicacao.md)
+[Conteúdo e comandos de curadoria](conteudo/ensino/README.md) · [IDs persistentes da tabela Carvalho–Navarro](conteudo/ensino/chaves/README.md) · [Cotejo documental das 11 pendências](conteudo/ensino/chaves/cotejo.md) · [Dados e proveniência](docs/ensino/dados-e-proveniencia.md) · [Protocolo de revisão](docs/ensino/protocolo-de-revisao.md) · [Auditoria e avaliação](docs/ensino/analise-e-avaliacao.md) · [Testes e publicação](docs/ensino/testes-e-publicacao.md)
 
 </details>
 
